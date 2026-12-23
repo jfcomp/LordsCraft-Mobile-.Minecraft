@@ -1,3 +1,5 @@
+<img width="1002" height="156" alt="image" src="https://github.com/user-attachments/assets/5ca1b1c9-091e-496d-8996-77a4441fe2a4" />
+
 # LordsCraft Launcher Mobile – Minecraft Files
 
 Official Minecraft files repository for the LordsCraft Launcher Mobile.
